@@ -1,5 +1,5 @@
 # Retail-Data-Preparation-Project
-# Retail Data Preparation Project
+
 
 ## 1. Project Overview
 
